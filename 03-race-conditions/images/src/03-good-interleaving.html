@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">The lucky order: one after the other</div>
+<table class="t"><tr><th>Step</th><th>Thread</th><th>Does</th><th><code>totalRequests</code> in memory</th></tr><tr><td>1</td><td><span class="pill" style="background:#3b82f622;color:#3b82f6">Thread 1</span></td><td>reads 0</td><td><code>0</code></td></tr><tr><td>2</td><td><span class="pill" style="background:#3b82f622;color:#3b82f6">Thread 1</span></td><td>writes 0 + 1</td><td><code>1</code></td></tr><tr><td>3</td><td><span class="pill" style="background:#f9731622;color:#f97316">Thread 2</span></td><td>reads 1</td><td><code>1</code></td></tr><tr><td>4</td><td><span class="pill" style="background:#f9731622;color:#f97316">Thread 2</span></td><td>writes 1 + 1</td><td><code>2</code></td></tr></table>
+<div class="caption">If one thread finishes all three steps before the other starts, I get 2.</div>
+</div>

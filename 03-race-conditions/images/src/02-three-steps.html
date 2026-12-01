@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title"><code>totalRequests++</code> is really three steps</div>
+<div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big">1. read</div><div class="small">load the value from memory into a register</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell green" style="flex:1;min-width:0px"><div class="big">2. add</div><div class="small">add 1 in the register</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell orange" style="flex:1;min-width:0px"><div class="big">3. write</div><div class="small">store the register back to memory</div></div></div>
+<div class="caption">Another thread can run between any two of these steps. Nothing in plain <code>int</code> stops it.</div>
+</div>

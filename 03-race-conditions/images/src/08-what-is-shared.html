@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Which data in a request handler is shared?</div>
+<table class="t"><tr><th>Data</th><th>Shared between threads?</th><th>Race possible?</th></tr><tr><td>a local like <code>int localValue</code></td><td>no, each thread has its own stack</td><td><span class="pill ok">no</span></td></tr><tr><td>a global that is only read, like <code>clientId</code></td><td>yes</td><td><span class="pill ok">no, nobody writes</span></td></tr><tr><td>a global counter like <code>totalRequests</code></td><td>yes</td><td><span class="pill">yes</span></td></tr><tr><td>a shared queue, map, cache or metadata table</td><td>yes</td><td><span class="pill">yes, and worse</span></td></tr></table>
+<div class="caption">Containers are worse than counters: an unsynchronised <code>std::map</code> insert can corrupt the tree, not just lose a number.</div>
+</div>

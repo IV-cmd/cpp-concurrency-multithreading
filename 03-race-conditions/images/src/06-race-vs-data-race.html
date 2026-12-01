@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Two terms that sound the same</div>
+<table class="t"><tr><th>Term</th><th>What it means</th><th>Example</th></tr><tr><td>race condition</td><td>the result depends on the timing of threads</td><td>two threads both decide "the file doesn't exist yet" and both create it</td></tr><tr><td>data race</td><td>unsynchronised access to one location, at least one write</td><td>two threads running <code>totalRequests++</code> on a plain <code>int</code></td></tr></table>
+<div class="caption">A data race is a specific C++ rule violation. A race condition is a logic bug about ordering, and it can happen even with no data race.</div>
+</div>

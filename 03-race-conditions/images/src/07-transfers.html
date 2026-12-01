@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Why a wrong counter matters in a storage server</div>
+<div class="row" style=""><div class="cell green" style="flex:1;min-width:0px"><div class="big"><code>startTransfer()</code></div><div class="small"><code>activeTransfers++</code></div></div><div class="cell orange" style="flex:1;min-width:0px"><div class="big"><code>finishTransfer()</code></div><div class="small"><code>activeTransfers--</code></div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell gray" style="flex:1;min-width:0px"><div class="big">dashboards</div><div class="small">show the wrong load</div></div><div class="cell red" style="flex:1;min-width:0px"><div class="big">admission control</div><div class="small">rejects or over-admits clients</div></div><div class="cell gray" style="flex:1;min-width:0px"><div class="big">debugging</div><div class="small">fails only under heavy load</div></div></div>
+<div class="caption">Every start is matched by a finish, so the counter should come back to 0. Under a race it doesn't.</div>
+</div>

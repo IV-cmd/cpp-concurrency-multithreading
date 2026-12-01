@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">What GCC actually generated</div>
+<table class="t"><tr><th>Code</th><th>-O0</th><th>-O2</th></tr><tr><td><code>totalRequests++;</code></td><td><code>mov eax, [totalRequests]</code><br><code>add eax, 1</code><br><code>mov [totalRequests], eax</code></td><td><code>add [totalRequests], 1</code></td></tr><tr><td>the loop in <code>handleRequest(int times)</code></td><td>one read, add, write per iteration</td><td><code>add [totalRequests], edi</code>: the whole loop became one add of <code>times</code></td></tr></table>
+<div class="caption">Even the single <code>add</code> to memory has no <code>lock</code> prefix, so the CPU still does a read and a write that another core can get between.</div>
+</div>

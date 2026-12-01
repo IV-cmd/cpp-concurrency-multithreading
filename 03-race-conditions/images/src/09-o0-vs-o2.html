@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Measured: <code>lost_updates.cpp</code>, two threads × 1,000,000</div>
+<table class="t"><tr><th>Trial</th><th>-O0 total</th><th>-O0 lost</th><th>-O2 total</th><th>-O2 lost</th></tr><tr><td>1</td><td>1,185,509</td><td><span class="pill">814,491</span></td><td>2,000,000</td><td><span class="pill ok">0</span></td></tr><tr><td>2</td><td>965,441</td><td><span class="pill">1,034,559</span></td><td>2,000,000</td><td><span class="pill ok">0</span></td></tr><tr><td>3</td><td>996,917</td><td><span class="pill">1,003,083</span></td><td>2,000,000</td><td><span class="pill ok">0</span></td></tr><tr><td>4</td><td>1,000,659</td><td><span class="pill">999,341</span></td><td>2,000,000</td><td><span class="pill ok">0</span></td></tr><tr><td>5</td><td>1,010,580</td><td><span class="pill">989,420</span></td><td>2,000,000</td><td><span class="pill ok">0</span></td></tr></table>
+<div class="caption">At -O0 about half the increments vanished. At -O2 none did, but the race is still there: ThreadSanitizer reports it either way.</div>
+</div>

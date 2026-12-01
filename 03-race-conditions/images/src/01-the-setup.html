@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Two threads, one counter</div>
+<div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big">Thread 1</div><div class="small"><code>totalRequests++</code></div></div><div class="cell orange" style="flex:1;min-width:0px"><div class="big">Thread 2</div><div class="small"><code>totalRequests++</code></div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell purple" style="flex:1;min-width:0px"><div class="big"><code>int totalRequests = 0;</code></div><div class="small">one global, shared by every thread</div></div></div>
+<div class="caption">Each thread adds 1 once. I expect 2 at the end.</div>
+</div>
