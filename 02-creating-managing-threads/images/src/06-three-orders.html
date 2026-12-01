@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Three different orders that are easy to mix up</div>
+<table class="t"><tr><th>Order</th><th>Decided by</th><th>In my example</th></tr><tr><td>creation order</td><td>my code</td><td>t1, t2, t3</td></tr><tr><td>run and finish order</td><td>the OS scheduler</td><td><span class="pill warn">different on every run</span></td></tr><tr><td>join order</td><td>my code</td><td>t1, t2, t3: only the order main waits in</td></tr></table>
+<div class="caption">Joining t1 first doesn't make t1 run first. If t3 finishes early, its <code>join()</code> just returns immediately.</div>
+</div>

@@ -18,6 +18,9 @@ Phase 3 of my systems engineering notes: threads, mutexes, locks, condition vari
 | # | Module |
 |---|---|
 | 1 | [Processes and threads](01-processes-and-threads/) |
+| 2 | [Creating and managing threads](02-creating-managing-threads/) |
+| 3 | [Race conditions](03-race-conditions/) |
+| 4 | [Mutexes and locks](04-mutexes-and-locks/) |
 
 ## Diagrams
 

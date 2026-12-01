@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Three requests, three execution paths</div>
+<div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big">Client A</div><div class="small">read file</div></div><div class="cell green" style="flex:1;min-width:0px"><div class="big">Client B</div><div class="small">write file</div></div><div class="cell orange" style="flex:1;min-width:0px"><div class="big">Client C</div><div class="small">check metadata</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big"><code>std::thread t1(readFile)</code></div></div><div class="cell green" style="flex:1;min-width:0px"><div class="big"><code>std::thread t2(writeFile)</code></div></div><div class="cell orange" style="flex:1;min-width:0px"><div class="big"><code>std::thread t3(checkMetadata)</code></div></div></div>
+<div class="caption">Writing a function doesn't create a thread. Constructing a <code>std::thread</code> with that function does.</div>
+</div>

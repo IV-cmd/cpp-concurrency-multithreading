@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">How arguments reach the thread</div>
+<table class="t"><tr><th>I write</th><th>The thread gets</th><th>Use it when</th></tr><tr><td><code>std::thread t(handleRequest, 101)</code></td><td>its own copy of <code>101</code></td><td>the thread only needs the value</td></tr><tr><td><code>std::thread t(addBytes, std::ref(total), 4096)</code></td><td>a reference to my <code>total</code></td><td>the thread must update my variable</td></tr><tr><td><code>std::thread t(addBytes, total, 4096)</code></td><td><span class="pill">compile error</span></td><td>never: it can't bind a copy to <code>long&amp;</code></td></tr><tr><td><code>std::thread t([clientId] { ... })</code></td><td>a copy captured by the lambda</td><td>short work written inline</td></tr></table>
+<div class="caption"><code>std::thread</code> copies every argument into the new thread first. <code>std::ref</code> is how I say "I really do mean this variable".</div>
+</div>

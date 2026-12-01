@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Every <code>std::thread</code> has to end up joined or detached</div>
+<table class="t"><tr><th>State of the object</th><th><code>joinable()</code></th><th>What its destructor does</th></tr><tr><td>just constructed with a function</td><td><code>true</code></td><td><span class="pill">calls std::terminate()</span></td></tr><tr><td>after <code>join()</code></td><td><code>false</code></td><td><span class="pill ok">nothing</span></td></tr><tr><td>after <code>detach()</code></td><td><code>false</code></td><td><span class="pill ok">nothing</span></td></tr><tr><td>default-constructed, no function</td><td><code>false</code></td><td><span class="pill ok">nothing</span></td></tr></table>
+<div class="caption">Forgetting both is not a silent bug: the program aborts as soon as a joinable thread object goes out of scope.</div>
+</div>

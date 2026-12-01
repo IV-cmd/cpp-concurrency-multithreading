@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">With and without the parentheses</div>
+<table class="t"><tr><th>I write</th><th>What C++ sees</th><th>Result</th></tr><tr><td><code>std::thread w(handleRequest);</code></td><td>the function itself, to run on the new thread</td><td><span class="pill ok">compiles, runs on worker</span></td></tr><tr><td><code>std::thread w(handleRequest());</code></td><td>a call to <code>handleRequest()</code> whose <code>void</code> result is passed to the constructor</td><td><span class="pill">error: invalid use of void expression</span></td></tr></table>
+<div class="caption">With the parentheses I'd be asking for the function's result, not the function. GCC 11 stops it at compile time.</div>
+</div>

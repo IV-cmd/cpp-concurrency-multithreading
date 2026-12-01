@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">The rules I follow for now</div>
+<table class="t"><tr><th>Situation</th><th>What I do</th></tr><tr><td>I start a thread</td><td>make sure every path reaches <code>join()</code></td></tr><tr><td>the thread needs a value</td><td>pass it by value or capture it by value</td></tr><tr><td>the thread must change my variable</td><td><code>std::ref</code>, and join before the variable goes away</td></tr><tr><td>I'm tempted to <code>detach()</code></td><td>only if the thread uses nothing that can die before it, and the program can exit without it</td></tr></table>
+
+</div>
