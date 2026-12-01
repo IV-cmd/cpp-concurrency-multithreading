@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">A mutex only protects code that uses it</div>
+<div class="row" style=""><div class="cell green" style="flex:1;min-width:0px"><div class="big"><code>threadA()</code></div><div class="small"><code>lock_guard</code>, then <code>totalRequests++</code></div></div><div class="cell red" style="flex:1;min-width:0px"><div class="big"><code>threadB()</code></div><div class="small"><code>totalRequests++</code>, no lock</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell red" style="flex:1;min-width:0px"><div class="big"><code>totalRequests</code></div><div class="small">still a data race</div></div></div>
+<div class="caption">The mutex isn't attached to the variable. It's an agreement, and every thread that touches the data has to keep it.</div>
+</div>

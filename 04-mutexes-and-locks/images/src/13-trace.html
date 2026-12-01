@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Measured: when <code>lock_guard</code> locks and unlocks</div>
+<table class="t"><tr><th>Function</th><th>What printed, in order</th></tr><tr><td><code>handleRequest</code></td><td>enter → <b>lock()</b> → increment → leave → <b>unlock()</b></td></tr><tr><td>nested <code>{ }</code> scope</td><td>enter → <b>lock()</b> → increment → <b>unlock()</b> → scope ended</td></tr><tr><td>early <code>return</code></td><td><b>lock()</b> → early return → <b>unlock()</b></td></tr></table>
+<div class="caption">unlock() always printed at the closing brace of the guard's scope, including on the early return.</div>
+</div>

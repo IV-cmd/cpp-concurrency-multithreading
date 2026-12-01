@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">A mutex is one key to one room</div>
+<div class="row" style=""><div class="cell green" style="flex:1;min-width:0px"><div class="big">Thread 1</div><div class="small">has the key, inside the room</div></div><div class="cell orange" style="flex:1;min-width:0px"><div class="big">Thread 2</div><div class="small">waits at the door in <code>lock()</code></div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell purple" style="flex:1;min-width:0px"><div class="big">critical section</div><div class="small"><code>totalRequests++</code></div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big"><code>unlock()</code></div><div class="small">Thread 1 hands the key back, Thread 2 goes in</div></div></div>
+<div class="caption">Mutex is short for mutual exclusion: at most one thread holds it at a time.</div>
+</div>

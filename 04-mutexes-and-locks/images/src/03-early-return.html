@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">The bug in manual locking</div>
+<div class="row" style=""><div class="cell green" style="flex:1;min-width:0px"><div class="big"><code>requestMutex.lock()</code></div><div class="small">taken</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell red" style="flex:1;min-width:0px"><div class="big"><code>if (someError) return;</code></div><div class="small">leaves the function here</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell gray" style="flex:1;min-width:0px"><div class="big"><code>requestMutex.unlock()</code></div><div class="small">never reached</div></div></div>
+<div class="caption">Every other thread that calls <code>lock()</code> now waits forever. An exception thrown in the middle does the same.</div>
+</div>

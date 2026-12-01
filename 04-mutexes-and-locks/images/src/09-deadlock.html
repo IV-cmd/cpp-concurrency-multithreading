@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Deadlock: two locks taken in opposite orders</div>
+<table class="t"><tr><th>Step</th><th>Thread 1</th><th>Thread 2</th></tr><tr><td>1</td><td>locks <code>mutexA</code></td><td></td></tr><tr><td>2</td><td></td><td>locks <code>mutexB</code></td></tr><tr><td>3</td><td><span class="pill warn">waits for mutexB</span></td><td></td></tr><tr><td>4</td><td></td><td><span class="pill warn">waits for mutexA</span></td></tr><tr><td>5</td><td><span class="pill">waits forever</span></td><td><span class="pill">waits forever</span></td></tr></table>
+<div class="caption">Each thread holds what the other needs. Nothing times out, nothing crashes: the program just stops making progress.</div>
+</div>

@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Same idea as Phase 2</div>
+<table class="t"><tr><th>Phase 2: memory</th><th>Phase 3: concurrency</th></tr><tr><td><code>unique_ptr</code> owns a heap object</td><td><code>lock_guard</code> owns a lock</td></tr><tr><td>destructor calls <code>delete</code></td><td>destructor calls <code>unlock()</code></td></tr><tr><td>no manual <code>delete</code></td><td>no manual <code>unlock()</code></td></tr><tr><td>RAII stops leaks</td><td>RAII stops forgotten unlocks</td></tr></table>
+
+</div>

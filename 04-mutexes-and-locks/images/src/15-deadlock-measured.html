@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Measured: <code>deadlock.cpp</code> under <code>timeout 3</code></div>
+<table class="t"><tr><th>Output, in order</th><th>Meaning</th></tr><tr><td>thread 1 locked mutex A</td><td>T1 holds A</td></tr><tr><td>thread 2 locked mutex B</td><td>T2 holds B</td></tr><tr><td>thread 1 waiting for mutex B</td><td><span class="pill warn">blocked</span></td></tr><tr><td>thread 2 waiting for mutex A</td><td><span class="pill warn">blocked</span></td></tr><tr><td>exit status: 124</td><td><span class="pill">timeout killed it after 3 s</span></td></tr><tr><td>with <code>-DFIXED</code>: both threads acquired both mutexes</td><td><span class="pill ok">finished</span></td></tr></table>
+
+</div>

@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">The life of a <code>std::lock_guard</code></div>
+<div class="row" style=""><div class="cell green" style="flex:1;min-width:0px"><div class="big">1. construct</div><div class="small">constructor calls <code>lock()</code></div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell purple" style="flex:1;min-width:0px"><div class="big">2. protected code</div><div class="small">no other thread can take this mutex</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell orange" style="flex:1;min-width:0px"><div class="big">3. leave the scope</div><div class="small">normal end, <code>return</code>, or exception</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big">4. destructor</div><div class="small">calls <code>unlock()</code></div></div></div>
+<div class="caption">There is no path out of the scope that skips step 4. That's the whole point.</div>
+</div>

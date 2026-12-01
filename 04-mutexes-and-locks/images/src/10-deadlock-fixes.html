@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Two ways out</div>
+<table class="t"><tr><th>Fix</th><th>Code</th><th>Why it works</th></tr><tr><td>one global order</td><td>every thread locks <code>mutexA</code> before <code>mutexB</code></td><td>no cycle can form</td></tr><tr><td><code>std::scoped_lock</code></td><td><code>std::scoped_lock lock(mutexA, mutexB);</code></td><td>takes both with a deadlock-avoidance algorithm, releases both in its destructor</td></tr></table>
+
+</div>

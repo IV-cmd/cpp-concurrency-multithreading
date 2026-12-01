@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Measured: two threads × 1,000,000 at -O2</div>
+<div style="display:flex;align-items:center;gap:12px;margin:8px 0"><div style="width:170px;font-size:14px;color:#374151">with the mutex</div><div style="flex:1"><div style="width:100.0%;height:26px;border-radius:6px;background:#22c55e"></div></div><div style="width:150px;font-size:14px;font-family:monospace">199.78 ms, total 2,000,000</div></div><div style="display:flex;align-items:center;gap:12px;margin:8px 0"><div style="width:170px;font-size:14px;color:#374151">no mutex</div><div style="flex:1"><div style="width:1.5%;height:26px;border-radius:6px;background:#ef4444"></div></div><div style="width:150px;font-size:14px;font-family:monospace">0.15 ms, total 2,000,000</div></div>
+<div class="caption">The mutex version locks and unlocks two million times. The unsynchronised one only "worked" because -O2 collapsed each loop into a single add. Correct by luck is still a data race.</div>
+</div>

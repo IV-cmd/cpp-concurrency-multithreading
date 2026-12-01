@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">What each call does</div>
+<table class="t"><tr><th>Call</th><th>If the mutex is free</th><th>If another thread holds it</th></tr><tr><td><code>lock()</code></td><td>takes it and carries on</td><td>blocks until it's released</td></tr><tr><td><code>try_lock()</code></td><td>takes it, returns <code>true</code></td><td>returns <code>false</code> straight away</td></tr><tr><td><code>unlock()</code></td><td>(must be the owner) releases it</td><td>undefined behaviour if I don't own it</td></tr></table>
+
+</div>
